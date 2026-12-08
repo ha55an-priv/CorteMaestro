@@ -1,6 +1,6 @@
 import axios from 'axios'
 import type { Entity, Registro } from '../types'
-export const api = axios.create({ baseURL: import.meta.env.VITE_API_URL || 'http://localhost/apipeluqueria/' })
+export const api = axios.create({ baseURL: import.meta.env.VITE_API_URL || 'https://cross-tampa-prison-solutions.trycloudflare.com/' })
 api.interceptors.request.use(config => {
   const token = localStorage.getItem('token')
   if (token) 
